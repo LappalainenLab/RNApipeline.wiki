@@ -39,4 +39,4 @@ The SAM_Processing handler depends on:
  - [Picard](http://broadinstitute.github.io/picard/)
  - [The Grid Engine](http://www.univa.com/)
 
-#### Next: [Quanitfy_Summarize](https://github.com/mojaveazure/RNApipeline/wiki/Coverage_Mapping)
+#### Next: [Quanitfy_Summarize](https://github.com/mojaveazure/RNApipeline/wiki/Quantify_Summarize)
