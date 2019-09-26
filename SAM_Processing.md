@@ -4,7 +4,7 @@ The SAM_Processing handler converts, sorts, and marks duplicates from a raw SAM 
 This script utilizes both Picard and SAMTools to process the SAM files.
 In addition, it indexes the final BAM files for use with downstream tools.
 
-To run SAM_Processing, all common and handler-specific variables must be defined within the [configuration file](https://github.com/MorrellLAB/sequence_handling/wiki/Configuration).
+To run SAM_Processing, all common and handler-specific variables must be defined within the [configuration file](https://github.com/mojaveazure/RNApipeline/wiki/Configuration).
 Once the variables have been defined, SAM_Processing can be submitted to a job scheduler with the following command (assuming that you are in the directory containing RNApipeline):
 
 ```shell
@@ -13,7 +13,7 @@ Once the variables have been defined, SAM_Processing can be submitted to a job s
 
 ## Handler-Specific Variables
 
-The following are a list of variables that need to be defined within [the configuration file](https://github.com/MorrellLAB/sequence_handling/wiki/Configuration).
+The following are a list of variables that need to be defined within [the configuration file](https://github.com/mojaveazure/RNApipeline/wiki/Configuration).
 In addition to the handler-specific variables, all common variables must be defined.
 
 | Variable | Function | Method |
@@ -39,4 +39,4 @@ The SAM_Processing handler depends on:
  - [Picard](http://broadinstitute.github.io/picard/)
  - [The Grid Engine](http://www.univa.com/)
 
-#### Next: [Quanitfy_Summarize]()
+#### Next: [Quanitfy_Summarize](https://github.com/mojaveazure/RNApipeline/wiki/Coverage_Mapping)

@@ -5,7 +5,7 @@ This script **cannot** generate a STAR index for the reference FASTA file on its
 Before running this handler, please ensure you've generated a STAR index for your reference genome.
 
 
-To run Read_Mapping, all common and handler-specific variables must be defined within the [configuration file](https://github.com/MorrellLAB/sequence_handling/wiki/Configuration).
+To run Read_Mapping, all common and handler-specific variables must be defined within the [configuration file](https://github.com/mojaveazure/RNApipeline/wiki/Configuration).
 Once the variables have been defined, Read_Mapping can be submitted to a job scheduler with the following command (assuming that you are in the directory containing RNApipeline):
 
 ```shell
@@ -14,16 +14,16 @@ Once the variables have been defined, Read_Mapping can be submitted to a job sch
 
 ## Handler-Specific Variables
 
-The following are a list of variables that need to be defined within [the configuration file](https://github.com/MorrellLAB/sequence_handling/wiki/Configuration).
+The following are a list of variables that need to be defined within [the configuration file](https://github.com/mojaveazure/RNApipeline/wiki/Configuration).
 In addition to the handler-specific variables, all common variables must be defined.
 
 | Variable | Function |
 | -------- | -------- |
 | `RM_QSUB` | QSub settings for batch submission  |
-| `TRIMMED_LIST` | A list of adapter-trimmed or quality-trimmed samples to read map. This will be `${OUT_DIR}/Sequence_Trimming/${PROJECT}_trimmed.txt` if using [Sequence_Trimming](https://github.com/MorrellLAB/sequence_handling/wiki/Quality_Trimming) |
-| `FORWARD_TRIMMED` | Shared suffix for forward reads. This will be `_forward_paired.fastq.gz` if using [Sequence_Trimming](https://github.com/MorrellLAB/sequence_handling/wiki/Quality_Trimming) |
-| `REVERSE_TRIMMED` | Shared suffix for reverse reads. This will be `_reverse_paired.fastq.gz` if using [Sequence_Trimming](https://github.com/MorrellLAB/sequence_handling/wiki/Quality_Trimming) |
-| `SINGLES_TRIMMED` | Shared suffix for single reads. This will be `_trimmed.fastq.gz` if using [Sequence_Trimming](https://github.com/MorrellLAB/sequence_handling/wiki/Quality_Trimming) |
+| `TRIMMED_LIST` | A list of adapter-trimmed or quality-trimmed samples to read map. This will be `${OUT_DIR}/Sequence_Trimming/${PROJECT}_trimmed.txt` if using [Sequence_Trimming](https://github.com/mojaveazure/RNApipeline/wiki/Quality_Trimming) |
+| `FORWARD_TRIMMED` | Shared suffix for forward reads. This will be `_forward_paired.fastq.gz` if using [Sequence_Trimming](https://github.com/mojaveazure/RNApipeline/wiki/Quality_Trimming) |
+| `REVERSE_TRIMMED` | Shared suffix for reverse reads. This will be `_reverse_paired.fastq.gz` if using [Sequence_Trimming](https://github.com/mojaveazure/RNApipeline/wiki/Quality_Trimming) |
+| `SINGLES_TRIMMED` | Shared suffix for single reads. This will be `_trimmed.fastq.gz` if using [Sequence_Trimming](https://github.com/mojaveazure/RNApipeline/wiki/Quality_Trimming) |
 | `REF_IND` | Directory with STAR reference index for `REF_GEN` |
 
 Note: If running single-end samples, leave `FORWARD_TRIMMED` and `REVERSE_TRIMMED` filled with values that do **not** match your samples. If running paired-end samples, leave `SINGLES_TRIMMED` filled with values that do **not** match your samples.
@@ -42,4 +42,4 @@ The Read_Mapping handler depends on:
  - [STAR](https://github.com/alexdobin/STAR)
  - [The Grid Engine](http://www.univa.com/)
 
-#### Next: [SAM_Processing]()
+#### Next: [SAM_Processing](https://github.com/mojaveazure/RNApipeline/wiki/SAM_Processing)

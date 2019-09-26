@@ -3,7 +3,7 @@
 The Quantify_Summarize handler quantifies expression and generates some population summary statistics using processed BAM files.
 This script utilizes featureCounts for the gene quantification, and custom BASH functions for summary information.
 
-To run Quantify_Summarize, all common and handler-specific variables must be defined within the [configuration file](https://github.com/MorrellLAB/sequence_handling/wiki/Configuration).
+To run Quantify_Summarize, all common and handler-specific variables must be defined within the [configuration file](https://github.com/mojaveazure/RNApipeline/wiki/Configuration).
 Once the variables have been defined, Quantify_Summarize can be submitted to a job scheduler with the following command (assuming that you are in the directory containing RNApipeline):
 
 ```shell
@@ -12,7 +12,7 @@ Once the variables have been defined, Quantify_Summarize can be submitted to a j
 
 ## Handler-Specific Variables
 
-The following are a list of variables that need to be defined within [the configuration file](https://github.com/MorrellLAB/sequence_handling/wiki/Configuration).
+The following are a list of variables that need to be defined within [the configuration file](https://github.com/mojaveazure/RNApipeline/wiki/Configuration).
 In addition to the handler-specific variables, all common variables must be defined.
 
 | Variable | Function |

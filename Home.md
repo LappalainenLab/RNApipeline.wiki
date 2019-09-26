@@ -36,7 +36,7 @@ MSI's resources make extensive use of a module system, in which software is inst
 ```shell
 echo export MODULEPATH=/panfs/roc/groups/9/morrellp/public/Modules:'$MODULEPATH' >> ~/.bash_profile
 ```
-Please check the [dependencies page](https://github.com/MorrellLAB/sequence_handling/wiki/Dependencies) to see which programs are necessary for each handler.
+Please check the [dependencies page](https://github.com/mojaveazure/RNApipeline/wiki/Dependencies) to see which programs are necessary for each handler.
 
 ## Next Steps
 
@@ -44,6 +44,6 @@ Before beginning RNApipeline, make sure that your FastQ samples have been merged
 It will be much harder to merge and/or rename files later in the pipeline.
 
 
-1. Install or locate the correct version of each of the [dependencies](https://github.com/MorrellLab/sequence_handling/wiki/Dependencies). (MSI users simply need to have access to all of the required modules.)
-2. Create a list of your samples using [`sample_list_generator.sh`](https://github.com/MorrellLAB/sequence_handling/wiki/sample_list_generator.sh).
-3. Fill out a [configuration](https://github.com/MorrellLAB/sequence_handling/wiki/Configuration) file for your project.
+1. Install or locate the correct version of each of the dependencies
+2. Create a list of your samples <!--using [`sample_list_generator.sh`](https://github.com/mojaveazure/RNApipeline/wiki/sample_list_generator.sh).-->
+3. Fill out a [configuration](https://github.com/mojaveazure/RNApipeline/wiki/Configuration) file for your project
