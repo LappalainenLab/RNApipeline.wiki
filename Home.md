@@ -7,10 +7,10 @@ This repository contains scripts, called handlers, that automate the process of 
 To set up RNApipeline, open a terminal and type:
 
 ```shell
-git clone https://github.com/mojaveazure/RNApipeline.git
+git clone https://github.com/LappalainenLab/RNApipeline.git
 ```
 
-If you don't have Git installed, you can go to [the repository on GitHub](https://github.com/mojaveazure/RNApipeline) and select `Download ZIP` on the right-hand side. No GitHub account is required for downloading through either method.
+If you don't have Git installed, you can go to [the repository on GitHub](https://github.com/LappalainenLab/RNApipeline) and select `Download ZIP` on the right-hand side. No GitHub account is required for downloading through either method.
 
 To see usage information about RNApipeline, go into the sequence handling directory
 
@@ -36,7 +36,7 @@ MSI's resources make extensive use of a module system, in which software is inst
 ```shell
 echo export MODULEPATH=/panfs/roc/groups/9/morrellp/public/Modules:'$MODULEPATH' >> ~/.bash_profile
 ```
-Please check the [dependencies page](https://github.com/mojaveazure/RNApipeline/wiki/Dependencies) to see which programs are necessary for each handler.
+Please check the [dependencies page](https://github.com/LappalainenLab/RNApipeline/wiki/Dependencies) to see which programs are necessary for each handler.
 
 ## Next Steps
 
@@ -45,5 +45,5 @@ It will be much harder to merge and/or rename files later in the pipeline.
 
 
 1. Install or locate the correct version of each of the dependencies
-2. Create a list of your samples <!--using [`sample_list_generator.sh`](https://github.com/mojaveazure/RNApipeline/wiki/sample_list_generator.sh).-->
-3. Fill out a [configuration](https://github.com/mojaveazure/RNApipeline/wiki/Configuration) file for your project
+2. Create a list of your samples <!--using [`sample_list_generator.sh`](https://github.com/LappalainenLab/RNApipeline/wiki/sample_list_generator.sh).-->
+3. Fill out a [configuration](https://github.com/LappalainenLab/RNApipeline/wiki/Configuration) file for your project

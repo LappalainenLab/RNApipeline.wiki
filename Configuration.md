@@ -17,13 +17,13 @@ These are parameters that are used by multiple handlers.
 | `EMAIL` | An email address used to receive notifications when a batch submission begins execution, finishes, or is aborted | All |
 | `REF_GEN` | The full file path to the reference genome for your samples. All samples to be processed must use the same reference genome | Read\_Mapping, SAM\_Processing
 
-## [Quality_Assessment](https://github.com/mojaveazure/RNApipeline/wiki/Quality_Assessment)
+## [Quality_Assessment](https://github.com/LappalainenLab/RNApipeline/wiki/Quality_Assessment)
 
 | Variable | Function |
 | -------- | -------- |
 | `QA_QSUB` | QSub settings for batch submission |
 
-## [Sequence_Trimming](https://github.com/mojaveazure/RNApipeline/wiki/Sequence_Trimming)
+## [Sequence_Trimming](https://github.com/LappalainenLab/RNApipeline/wiki/Sequence_Trimming)
 
 | Variable | Function |
 | -------- | -------- |
@@ -35,20 +35,20 @@ These are parameters that are used by multiple handlers.
 
 Note: If you have single-end samples, leave `FORWARD_NAMING` and `REVERSE_NAMING` filled with values that do **not** match your samples. If none of your samples match the forward or reverse naming suffixes, Adapter_Trimming will automatically assume that the samples are single-end.
 
-### [Read_Mapping](https://github.com/mojaveazure/RNApipeline/wiki/Read_Mapping)
+### [Read_Mapping](https://github.com/LappalainenLab/RNApipeline/wiki/Read_Mapping)
 
 | Variable | Function |
 | -------- | -------- |
 | `RM_QSUB` | QSub settings for batch submission  |
-| `TRIMMED_LIST` | A list of adapter-trimmed or quality-trimmed samples to read map. This will be `${OUT_DIR}/Sequence_Trimming/${PROJECT}_trimmed.txt` if using [Sequence_Trimming](https://github.com/mojaveazure/RNApipeline/wiki/Quality_Trimming) |
-| `FORWARD_TRIMMED` | Shared suffix for forward reads. This will be `_forward_paired.fastq.gz` if using [Sequence_Trimming](https://github.com/mojaveazure/RNApipeline/wiki/Quality_Trimming) |
-| `REVERSE_TRIMMED` | Shared suffix for reverse reads. This will be `_reverse_paired.fastq.gz` if using [Sequence_Trimming](https://github.com/mojaveazure/RNApipeline/wiki/Quality_Trimming) |
-| `SINGLES_TRIMMED` | Shared suffix for single reads. This will be `_trimmed.fastq.gz` if using [Sequence_Trimming](https://github.com/mojaveazure/RNApipeline/wiki/Quality_Trimming) |
+| `TRIMMED_LIST` | A list of adapter-trimmed or quality-trimmed samples to read map. This will be `${OUT_DIR}/Sequence_Trimming/${PROJECT}_trimmed.txt` if using [Sequence_Trimming](https://github.com/LappalainenLab/RNApipeline/wiki/Quality_Trimming) |
+| `FORWARD_TRIMMED` | Shared suffix for forward reads. This will be `_forward_paired.fastq.gz` if using [Sequence_Trimming](https://github.com/LappalainenLab/RNApipeline/wiki/Quality_Trimming) |
+| `REVERSE_TRIMMED` | Shared suffix for reverse reads. This will be `_reverse_paired.fastq.gz` if using [Sequence_Trimming](https://github.com/LappalainenLab/RNApipeline/wiki/Quality_Trimming) |
+| `SINGLES_TRIMMED` | Shared suffix for single reads. This will be `_trimmed.fastq.gz` if using [Sequence_Trimming](https://github.com/LappalainenLab/RNApipeline/wiki/Quality_Trimming) |
 | `REF_IND` | Directory with STAR reference index for `REF_GEN` |
 
 Note: If running single-end samples, leave `FORWARD_TRIMMED` and `REVERSE_TRIMMED` filled with values that do **not** match your samples. If running paired-end samples, leave `SINGLES_TRIMMED` filled with values that do **not** match your samples.
 
-### [SAM_Processing](https://github.com/mojaveazure/RNApipeline/wiki/SAM_Processing)
+### [SAM_Processing](https://github.com/LappalainenLab/RNApipeline/wiki/SAM_Processing)
 
 | Variable | Function | Method |
 | -------- | -------- | ------ |
@@ -56,7 +56,7 @@ Note: If running single-end samples, leave `FORWARD_TRIMMED` and `REVERSE_TRIMME
 | `MAPPED_LIST` | A list of full file paths to the read-mapped samples. This will be `${OUT_DIR}/Read_Mapping/${PROJECT}_Mapped.txt` if using [Read\_Mapping]() |
 | `INDEX_TYPE` | Generate either BAI or CSI indices for final BAM file |
 
-### [Quantify_Summarize](https://github.com/mojaveazure/RNApipeline/wiki/Quantify_Summarize)
+### [Quantify_Summarize](https://github.com/LappalainenLab/RNApipeline/wiki/Quantify_Summarize)
 
 | Variable | Function |
 | -------- | -------- |

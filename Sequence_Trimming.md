@@ -5,7 +5,7 @@ This script utilizes Trimmomatic to perform the trimming.
 Sequence_Trimming supports both uncompressed and gzipped FASTQ files as input.
 
 
-To run Sequence_Trimming, all common and handler-specific variables must be defined within the [configuration file](https://github.com/mojaveazure/RNApipeline/wiki/Configuration).
+To run Sequence_Trimming, all common and handler-specific variables must be defined within the [configuration file](https://github.com/LappalainenLab/RNApipeline/wiki/Configuration).
 Once the variables have been defined, Sequence_Trimming can be submitted to a job scheduler with the following command (assuming that you are in the directory containing RNApipeline):
 
 ```shell
@@ -14,7 +14,7 @@ Once the variables have been defined, Sequence_Trimming can be submitted to a jo
 
 ## Handler-Specific Variables
 
-The following are a list of variables that need to be defined within [the configuration file](https://github.com/mojaveazure/RNApipeline/wiki/Configuration).
+The following are a list of variables that need to be defined within [the configuration file](https://github.com/LappalainenLab/RNApipeline/wiki/Configuration).
 In addition to the handler-specific variables, all common variables must be defined.
 
 | Variable | Function |
@@ -43,4 +43,4 @@ The Sequence_Trimming handler depends on:
  - [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic)
  - [The Grid Engine](http://www.univa.com/)
 
-#### Next: [Read_Mapping](https://github.com/mojaveazure/RNApipeline/wiki/Read_Mapping)
+#### Next: [Read_Mapping](https://github.com/LappalainenLab/RNApipeline/wiki/Read_Mapping)

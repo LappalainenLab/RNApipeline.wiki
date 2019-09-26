@@ -5,7 +5,7 @@ FastQC can process any type of FASTQ encoding and can handle sample inputs that 
 Running Quality_Assessment will produce a HTML document for each sample and a summary file for all samples containing metrics on the sequence quality, sequence length distribution, sequence duplication levels, adapter content, and other quality statistics.
 For more information on these metrics, view the [FastQC documentation](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/).
 
-To run Quality_Assessment, all common and handler-specific variables must be defined within the [configuration file](https://github.com/mojaveazure/RNApipeline/wiki/Configuration).
+To run Quality_Assessment, all common and handler-specific variables must be defined within the [configuration file](https://github.com/LappalainenLab/RNApipeline/wiki/Configuration).
 Once the variables have been defined, Quality_Assessment can be submitted to a job scheduler with the following command (assuming that you are in the directory containing RNApipeline):
 
 ```shell
@@ -14,7 +14,7 @@ Once the variables have been defined, Quality_Assessment can be submitted to a j
 
 ## Handler-Specific Variables
 
-The following are a list of variables that need to be defined within [the configuration file](https://github.com/mojaveazure/RNApipeline/wiki/Configuration).
+The following are a list of variables that need to be defined within [the configuration file](https://github.com/LappalainenLab/RNApipeline/wiki/Configuration).
 In addition to the handler-specific variables, all common variables must be defined.
 
 | Variable | Function |
@@ -34,4 +34,4 @@ The Quality_Assessment handler depends on:
  - [GNU Parallel](http://www.gnu.org/software/parallel/)
  - [The Grid Engine](http://www.univa.com/)
 
-#### Next: [Sequence_Trimming](https://github.com/mojaveazure/RNApipeline/wiki/Sequence_Trimming)
+#### Next: [Sequence_Trimming](https://github.com/LappalainenLab/RNApipeline/wiki/Sequence_Trimming)
